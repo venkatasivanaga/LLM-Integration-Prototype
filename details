@@ -1,0 +1,4 @@
+• Developed an API layer to integrate an LLM into an application workflow (prompt templates, safety checks,
+structured outputs); containerized the service with Docker for consistent local and cloud-style deployment.
+• Implemented embedding-based retrieval concepts (chunking, vector search workflow) to ground responses; logged
+latency and quality signals to support monitoring and iteration.
